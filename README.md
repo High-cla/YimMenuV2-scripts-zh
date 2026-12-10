@@ -12,10 +12,10 @@
 
 ## 上游项目与进度
 
-| 项目 | 上游源码 | 许可证 / 发布状态 |
+| 项目 | 上游源码 | 本地化状态 |
 |---|---|---|
-| Ultimate Menu Enhanced | [Ultimate_Menu_Enhanced.lua](https://github.com/UltimateMenu/UltimateMenu/blob/main/YimMenu/Ultimate_Menu_Enhanced.lua) | 上游仓库提供 GPL-3.0；中文完整译本尚未提交 |
-| Bunker Research Unlocker | [Bunker Research Unlocker YimmenuV2.lua](https://github.com/YimMenu-Lua/BunkerResearchUnlocker/blob/main/Bunker%20Research%20Unlocker%20YimmenuV2.lua) | 上游仓库未发现许可证文件；译稿已准备，公开发布前需取得授权 |
+| Ultimate Menu Enhanced | [Ultimate_Menu_Enhanced.lua](https://github.com/UltimateMenu/UltimateMenu/blob/main/YimMenu/Ultimate_Menu_Enhanced.lua) | 简体中文 Lua 译本已放入 [Draft PR #1](https://github.com/High-cla/YimMenuV2-scripts-zh/pull/1)，待运行时验证 |
+| Bunker Research Unlocker | [Bunker Research Unlocker YimmenuV2.lua](https://github.com/YimMenu-Lua/BunkerResearchUnlocker/blob/main/Bunker%20Research%20Unlocker%20YimmenuV2.lua) | 51 项研究名称与界面字符串译稿已加入 PR；因上游未发现许可证，完整 Lua 衍生译本待授权 |
 
 ## 目录
 
