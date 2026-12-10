@@ -1005,6 +1005,228 @@ local UI_TRANSLATIONS = {
     ["Set Cut"] = "设置分成",
     ["Apply Cut"] = "应用分成",
     ["Read Cut"] = "读取分成",
+    -- 抢劫任务：佩里科岛、赌场、废品场与任务下拉选项
+    ["Elevator"] = "电梯",
+    ["Necklace"] = "项链",
+    ["Tequila"] = "龙舌兰酒",
+    ["Normal"] = "普通",
+    ["Hard"] = "困难",
+    ["Kosatka"] = "科萨特卡号",
+    ["Alkonost"] = "阿尔科诺斯特",
+    ["Velum"] = "维鲁姆",
+    ["Longfin"] = "长鳍快艇",
+    ["Aggressor"] = "强攻者",
+    ["Conspirator"] = "共谋者",
+    ["Crackshot"] = "神枪手",
+    ["Saboteur"] = "破坏者",
+    ["Marksman"] = "射手",
+    ["None"] = "无",
+    ["Cash"] = "现金",
+    ["Weed"] = "大麻",
+    ["Coke"] = "可卡因",
+    ["Gold"] = "黄金",
+    ["Arts"] = "艺术品",
+    ["Diamonds"] = "钻石",
+    ["Empty"] = "空",
+    ["Full"] = "已满",
+    ["Sawed-Off"] = "短管霰弹枪",
+    ["Geometric Set"] = "几何套装",
+    ["Hunter Set"] = "猎人套装",
+    ["Oni Half Mask Set"] = "鬼面半面具套装",
+    ["Emoji Set"] = "表情符号套装",
+    ["Ornate Skull Set"] = "华丽骷髅套装",
+    ["Lucky Fruit Set"] = "幸运水果套装",
+    ["Guerilla Set"] = "游击队套装",
+    ["Clown Set"] = "小丑套装",
+    ["Animal Set"] = "动物套装",
+    ["Riot Set"] = "暴乱套装",
+    ["Oni Full Mask Set"] = "鬼面全脸面具套装",
+    ["Hockey Set"] = "曲棍球套装",
+    ["Elite"] = "精英",
+    ["Pro"] = "专业",
+    ["Unit"] = "单位",
+    ["Rookie"] = "新手",
+    ["Level 1"] = "等级 1",
+    ["Level 2"] = "等级 2",
+    ["3.6mil Payout"] = "360 万收益",
+    ["Data Breaches"] = "数据泄露",
+    ["Bogdan Problem"] = "博格丹危机",
+    ["Doomsday Scenario"] = "末日情景",
+    ["2.55mil Payout"] = "255 万收益",
+    ["Cargo Ship"] = "货运集装箱",
+    ["Gangbanger"] = "帮派分子",
+    ["Duggan"] = "达根家族",
+    ["Podium"] = "豪华展厅",
+    ["McTony"] = "麦克托尼",
+    ["Version 1"] = "版本 1",
+    ["Version 2"] = "版本 2",
+    ["Version 3"] = "版本 3",
+    ["Version 4"] = "版本 4",
+    ["Version 5"] = "版本 5",
+    ["Can't Claim"] = "不可领取",
+    ["Can Claim"] = "可以领取",
+    ["Marina"] = "码头",
+    ["Nightlife Leak"] = "夜生活泄密",
+    ["Country Club"] = "乡村俱乐部",
+    ["Guest List"] = "宾客名单",
+    ["High Society Leak"] = "上流社会泄密",
+    ["Davis"] = "戴维斯",
+    ["Ballas"] = "巴勒帮",
+    ["South Central Leak"] = "南部中心泄密",
+    ["Studio Time"] = "录音室时间",
+    ["Don't Fuck With Dre"] = "别惹德瑞",
+    ["Union Deposit."] = "工会储蓄银行",
+    ["Superdol. Deal"] = "超级美元交易",
+    ["Bank Contract"] = "银行合约",
+    ["ECU Job"] = "ECU 差事",
+    ["Prison Contrac."] = "监狱合约",
+    ["Agency Deal"] = "事务所交易",
+    ["Lost Contract"] = "失落合约",
+    ["Data Contract"] = "数据合约",
+    ["Slush Fund"] = "秘密资金",
+    ["Breaking and Entering"] = "破门入室",
+    ["Concealed Rewards"] = "隐藏奖励",
+    ["Hit And Run"] = "撞了就跑",
+    ["Disorganized Crime"] = "混乱犯罪",
+    ["Scene of Crime"] = "犯罪现场",
+    ["Up n Running"] = "重新开张",
+    ["Mogul"] = "商业大亨",
+    ["Intel"] = "情报",
+    ["Iron Mule"] = "铁骡",
+    ["Ammunation"] = "武器国度",
+    ["Titan Job"] = "泰坦任务",
+    ["La Dernière Débauche"] = "最后的放纵",
+    ["Hare Oneself Think"] = "独自沉思",
+    ["The Downfall of Rome"] = "罗马的衰落",
+    ["Brother Brother"] = "兄弟情深",
+    ["A Cast of Characters"] = "众生百态",
+    ["Gone To Seed"] = "日渐衰败",
+    ["True Love"] = "真爱",
+    ["Breathless"] = "令人窒息",
+    ["Consumato"] = "消耗殆尽",
+    ["I Hear Voices"] = "我听见声音",
+    ["Winter, Nowhere"] = "无处之冬",
+    ["Pearl Necklace"] = "珍珠项链",
+    ["Chat on Fruit"] = "水果闲谈",
+    ["Pumpkin"] = "南瓜",
+    ["Twindifference"] = "双重差异",
+    ["Stacks Study V"] = "堆叠研究 V",
+    ["I, Fruit"] = "我，水果",
+    ["To Beat About Bush"] = "拐弯抹角",
+    ["In Excess Success"] = "过度成功",
+    ["Juiced"] = "榨汁",
+    ["Winding Road Home"] = "回家的曲折之路",
+    ["Teckels"] = "腊肠犬",
+    ["Trust"] = "信任",
+    ["Until Death"] = "直到死亡",
+    ["What Are Melons?"] = "什么是甜瓜？",
+    ["Outcome Endeavour"] = "结果探索",
+    ["Mi O Melee"] = "我的混战",
+    ["Clue Location 1"] = "线索地点 1",
+    ["Clue Location 2"] = "线索地点 2",
+    ["Clue Location 3"] = "线索地点 3",
+    ["Clue Location 4"] = "线索地点 4",
+    ["Clue Location 5"] = "线索地点 5",
+    ["Yeti Fight Location (1)"] = "雪怪战斗地点（1）",
+    ["Yeti Fight Location (2)"] = "雪怪战斗地点（2）",
+    ["Slot 1"] = "栏位 1",
+    ["Slot 2"] = "栏位 2",
+    ["Slot 3"] = "栏位 3",
+
+    -- 商业资产：资产名称、补给对象、保险箱与统计字段
+    ["Hands On Car Wash"] = "洗车行",
+    ["Smoke on the Water"] = "水上烟馆",
+    ["Higgins Helitours"] = "希金斯直升机观光",
+    ["Car Wash"] = "洗车行",
+    ["Weed Shop"] = "大麻商店",
+    ["Tour Company"] = "直升机观光公司",
+    ["MC Business 1"] = "摩托帮资产 1",
+    ["MC Business 2"] = "摩托帮资产 2",
+    ["MC Business 3"] = "摩托帮资产 3",
+    ["MC Business 4"] = "摩托帮资产 4",
+    ["MC Business 5"] = "摩托帮资产 5",
+    ["Acid Lab"] = "致幻剂实验室",
+    ["All"] = "全部",
+    ["Buy Made"] = "已完成采购",
+    ["Buy Undertaken"] = "已进行采购",
+    ["Sales Made"] = "已完成销售",
+    ["Sales Undertaken"] = "已进行销售",
+    ["Hangar Stats"] = "机库统计",
+    ["Bunker Stats"] = "地堡统计",
+    ["Nightclub Stats"] = "夜总会统计",
+    ["Special Cargo Stats"] = "特殊货物统计",
+    ["Closest Crate Warehouse"] = "最近的货箱仓库",
+
+    -- 商业资产：枪支厢型车位置与投掷武器
+    ["Paleto Bay - 1"] = "帕雷托湾 - 1",
+    ["Grapeseed - 2"] = "葡萄籽 - 2",
+    ["Sandy Shores - 3"] = "桑迪海岸 - 3",
+    ["Grand Senora - 4"] = "大塞诺拉 - 4",
+    ["Vinewood Hills - 5"] = "葡萄藤山 - 5",
+    ["Chumash - 6"] = "查玛什 - 6",
+    ["Paleto Forest - 7"] = "帕雷托森林 - 7",
+    ["Zancudo River - 8"] = "扎库多河 - 8",
+    ["Power Station - 9"] = "发电站 - 9",
+    ["Lago Zancudo - 10"] = "扎库多湖 - 10",
+    ["Grand Senora - 11"] = "大塞诺拉 - 11",
+    ["El Burro Heights - 12"] = "埃尔布罗高地 - 12",
+    ["Murrieta Heights - 13"] = "穆列塔高地 - 13",
+    ["Elysian Island - 14"] = "伊利西恩岛 - 14",
+    ["Tataviam - 15"] = "塔塔维亚姆 - 15",
+    ["La Mesa - 16"] = "拉梅萨 - 16",
+    ["Terminal - 17"] = "码头 - 17",
+    ["La Puerta - 18"] = "拉普尔塔 - 18",
+    ["La Mesa - 19"] = "拉梅萨 - 19",
+    ["Del Perro - 20"] = "德尔佩罗 - 20",
+    ["Magellan Ave - 21"] = "麦哲伦大道 - 21",
+    ["West Vinewood - 22"] = "西葡萄藤 - 22",
+    ["Downtown Vinewood - 23"] = "葡萄藤市中心 - 23",
+    ["Pillbox Hill - 24"] = "皮尔盒山 - 24",
+    ["Little Seoul - 25"] = "小首尔 - 25",
+    ["Alamo Sea - 26"] = "阿拉莫海 - 26",
+    ["North Chumash - 27"] = "北查玛什 - 27",
+    ["Mount Chiliad - 28"] = "奇力耶德山 - 28",
+    ["Mirror Park - 29"] = "镜湖公园 - 29",
+    ["Davis - 30"] = "戴维斯 - 30",
+    ["Grenade"] = "手榴弹",
+    ["Molotov"] = "燃烧瓶",
+    ["Pipe Bomb"] = "土制炸弹",
+    ["Proximity Mine"] = "感应地雷",
+    ["Tear Gas"] = "催泪瓦斯",
+    ["Sticky Bomb"] = "黏弹",
+    ["Jerry Can"] = "汽油桶",
+
+    -- 抢劫任务与商业资产：通知、帮助说明及动态标题
+    ["Works only for you. Allows you to get 12 millions bonus for The Pacific Standard Job on hard difficulty.\nEnable before starting the heist. Has a cooldown."] = "仅对你本人有效。可在困难难度的太平洋标准银行差事中额外获得 1200 万收益。\n请在开始抢劫前启用；此功能有冷却时间。",
+    ["Drilling process should've been skipped"] = "钻孔流程应该已跳过。",
+    ["Checkpoint should've been skipped"] = "检查点应该已跳过。",
+    ["All jobs should've been unlocked. Don't forget to restart the game"] = "所有任务应该已解锁。别忘了重启游戏。",
+    ["Team Lives value set to "] = "团队生命数已设置为 ",
+    ["Cooldown should've been skipped"] = "冷却时间应该已跳过。",
+    ["Cutscene skipped"] = "已跳过过场动画。",
+    ["Board should've been redrawn"] = "计划板应该已重新绘制。",
+    ["Acquire limit set to "] = "购买限额已设置为 ",
+    ["Trade in limit set to "] = "兑换限额已设置为 ",
+    ["Teleported to "] = "已传送至 ",
+    [": preps should've been completed"] = "：前置准备应该已完成。",
+    ["Safe should've been collected"] = "保险箱资金应该已收取。",
+    ["Skips almost all cooldowns."] = "跳过几乎所有冷却时间。",
+    ["CAUTION: might be unsafe, bans reported in the past.\nApplies the maximum price for your cargo. Use it in a solo session."] = "警告：此功能可能不安全，过去曾有封禁报告。\n请在单人战局中将货物售价设为最高。",
+    ["Fills your Hangar stock repeatedly."] = "持续补满机库货物库存。",
+    ["CAUTION: might be unsafe, bans reported in the past.\nApplies the maximum price for your stock. Use it in a solo session with a filled stock."] = "警告：此功能可能不安全，过去曾有封禁报告。\n请在库存已满的单人战局中将库存售价设为最高。",
+    ["Fills your Bunker stock. Also gets supplies for your Bunker repeatedly."] = "持续补满地堡库存，并反复为地堡补充物资。",
+    ["Locks the heat of all businesses on the current level."] = "将所有商业资产的热度锁定在当前等级。",
+    ["CAUTION: might be unsafe, bans reported in the past.\nApplies the maximum price for your goods. Use it in a solo session and don't use \"Sell All Goods\"."] = "警告：此功能可能不安全，过去曾有封禁报告。\n请在单人战局中将货物售价设为最高，且不要使用“出售全部货物”。",
+    ["ATTENTION: use at your own risk.\nFills the safe with $300k and collects it again, over and over."] = "注意：风险自负。\n反复向保险箱存入并收取 30 万现金。",
+    ["Locks the popularity of your Nightclub on the current level."] = "将夜总会人气锁定在当前等级。",
+    ["CAUTION: might be unsafe, bans reported in the past.\nApplies the maximum price for your crates. Use it in a solo session."] = "警告：此功能可能不安全，过去曾有封禁报告。\n请在单人战局中将货箱售价设为最高。",
+    ["ATTENTION: use at your own risk.\nCompletes buy and sell missions automatically and keeps the Warehouse screen running."] = "注意：风险自负。\n自动完成采购和销售任务，并保持仓库界面运行。",
+    ["ATTENTION: might be unsafe, if overused.\nFills your Nightclub safe with money."] = "注意：过度使用可能不安全。\n向夜总会保险箱填入现金。",
+    ["ATTENTION: might be unsafe, if overused.\nCollects money from your Nightclub safe. Works from anywhere on Enhanced."] = "注意：过度使用可能不安全。\n可在增强版的任意地点收取夜总会保险箱中的现金。",
+    ["Resupplies the selected business."] = "为所选商业资产补充物资。",
+    ["Enhanced only: collects the money of the selected business safe from anywhere."] = "仅增强版可用：可在任意地点收取所选商业资产保险箱中的资金。",
+    ["Fills the gun van with strong weapons like the Navy Revolver and the Railgun."] = "为武器厢型车补充海军左轮手枪、轨道炮等强力武器。",
+    ["Restores the slots to the state they had when you joined the session."] = "将栏位恢复为你加入战局时的状态。",
 }
 
 local function TranslateUI(value)
@@ -1020,6 +1242,18 @@ local function TranslateUI(value)
     if destination then return "传送到" .. TranslateUI(destination) .. "。" end
     local hiddenTab = value:match("^Hides the (.+) tab%.$")
     if hiddenTab then return "隐藏 " .. TranslateUI(hiddenTab) .. " 选项卡。" end
+    local heatAsset = value:match("^Locks the heat of your (.+) on the current level%.$")
+    if heatAsset then return "将" .. TranslateUI(heatAsset) .. "的热度锁定在当前等级。" end
+    local laptop = value:match("^Teleports you to the (.+) laptop%.$")
+    if laptop then return "传送到" .. TranslateUI(laptop) .. "的笔记本电脑。" end
+    local computer = value:match("^Teleports you to the (.+) computer%.$")
+    if computer then return "传送到" .. TranslateUI(computer) .. "的电脑。" end
+    local ownedEntrance = value:match("^Teleports you to the (.+)'s entrance%.$")
+    if ownedEntrance then return "传送到" .. TranslateUI(ownedEntrance) .. "的入口。" end
+    local ownedComputer = value:match("^Teleports you to the (.+)'s computer%.$")
+    if ownedComputer then return "传送到" .. TranslateUI(ownedComputer) .. "的电脑。" end
+    local nearestWarehouse = value:match("^Teleports you to the closest (.+)'s entrance%.$")
+    if nearestWarehouse then return "传送到最近的" .. TranslateUI(nearestWarehouse) .. "的入口。" end
     local translated = UI_TRANSLATIONS[key]
     if translated then return translated .. suffix end
     local prefixes = { { "Hide ", "隐藏 " }, { "Don't Apply ", "不应用" }, { "Refresh ", "刷新" }, { "Apply ", "应用" }, { "Teleport to ", "传送至" }, { "Selected ", "已选择" } }
@@ -7668,7 +7902,7 @@ local function BusinessStatEditor(page, title, entries, after)
         for i, entry in ipairs(entries) do
             inputs[i]:set_value(stats.get_int(MPX() .. entry[2]))
         end
-        notify.info(tostring(title), TranslateUI("Current values loaded"))
+        notify.info(TranslateUI(tostring(title)), TranslateUI("Current values loaded"))
     end)
     page:Button("Apply " .. title, function()
         local values = {}
@@ -7681,7 +7915,7 @@ local function BusinessStatEditor(page, title, entries, after)
             end
         end
         if after then after(values) end
-        notify.info(tostring(title), TranslateUI("Stats should've been applied. Change session to see them"))
+        notify.info(TranslateUI(tostring(title)), TranslateUI("Stats should've been applied. Change session to see them"))
     end)
 end
 
@@ -7756,7 +7990,7 @@ local function TeleportToBlip(sprite, label)
     if blip ~= 0 and HUD.DOES_BLIP_EXIST(blip) then
         selfTP(true, false, HUD.GET_BLIP_COORDS(blip))
     else
-        notify.info(tostring(label), TranslateUI("Entrance blip not found. Do you own it?"))
+        notify.info(TranslateUI(tostring(label)), TranslateUI("Entrance blip not found. Do you own it?"))
     end
 end
 
@@ -8021,11 +8255,11 @@ for _, front in ipairs(fronts) do
         function() lockedHeat = nil end, 1000)
     MoneyFrontsMenu:Button("Max Heat", function()
         SetHeat(front, 100)
-        notify.info(tostring(front.short), TranslateUI("Heat should've been maximized"))
+        notify.info(TranslateUI(tostring(front.short)), TranslateUI("Heat should've been maximized"))
     end)
     MoneyFrontsMenu:Button("Min Heat", function()
         SetHeat(front, 0)
-        notify.info(tostring(front.short), TranslateUI("Heat should've been minimized"))
+        notify.info(TranslateUI(tostring(front.short)), TranslateUI("Heat should've been minimized"))
     end)
     local heatInput = MoneyFrontsMenu:InputInt("Heat Percentage")
     MoneyFrontsMenu:Button("Apply Heat Percentage", function()
