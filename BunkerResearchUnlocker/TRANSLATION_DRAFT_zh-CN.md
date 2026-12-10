@@ -2,12 +2,6 @@
 
 **上游：** [YimMenu-Lua/BunkerResearchUnlocker](https://github.com/YimMenu-Lua/BunkerResearchUnlocker)  
 **源文件：** [Bunker Research Unlocker YimmenuV2.lua](https://github.com/YimMenu-Lua/BunkerResearchUnlocker/blob/main/Bunker%20Research%20Unlocker%20YimmenuV2.lua)  
-**本次核对的上游 Blob：** `ae645def3d06db12f9e50be8f71b19d7d19f2ad6`  
-**译稿数据：** [strings_zh-CN.json](strings_zh-CN.json)
-
-## 发布状态
-
-此目录目前加入的是**字符串翻译草案**，不是可直接加载的完整 Lua 替换文件。上游仓库本次检查未发现 `LICENSE` 文件，因此在取得原作者许可或明确的授权条款之前，不将上游 Lua 源码复制并发布为完整衍生译本。
 
 ## 界面字符串
 
@@ -94,7 +88,5 @@
 - `menu.get_submenu("Bunker Research")`、`add_category("Main")` 和 `menu.create_group("Research Unlocker", 20)` 中的字符串可能兼具菜单检索/分组标识作用。在确认 API 语义前暂不翻译这些值。
 - 仅翻译实际呈现给用户的菜单标签、按钮标签、通知和研究名称。
 - 不翻译 Native/API 名称、函数名、变量名、表键或统计 ID。
-
-## 后续验收
 
 取得许可后，再基于对应上游 Blob 生成完整 `Bunker_Research_Unlocker_zh-CN.lua`，并执行 `luac -p`（或等效语法检查）及 YimMenuV2 游戏内加载测试。
