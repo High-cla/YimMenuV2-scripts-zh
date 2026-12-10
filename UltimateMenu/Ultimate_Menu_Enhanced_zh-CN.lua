@@ -1246,10 +1246,6 @@ local function TranslateUI(value)
     if group then return "决定是否应用" .. TranslateUI(group) .. "的数值。" end
     local location = value:match("^Teleports you to the entrance of your (.+)%.?$")
     if location then return "传送到你的" .. TranslateUI(location) .. "入口。" end
-    local destination = value:match("^Teleports you to the (.+)%.?$")
-    if destination then return "传送到" .. TranslateUI(destination) .. "。" end
-    local hiddenTab = value:match("^Hides the (.+) tab%.$")
-    if hiddenTab then return "隐藏 " .. TranslateUI(hiddenTab) .. " 选项卡。" end
     local heatAsset = value:match("^Locks the heat of your (.+) on the current level%.$")
     if heatAsset then return "将" .. TranslateUI(heatAsset) .. "的热度锁定在当前等级。" end
     local laptop = value:match("^Teleports you to the (.+) laptop%.$")
@@ -1262,6 +1258,10 @@ local function TranslateUI(value)
     if ownedComputer then return "传送到" .. TranslateUI(ownedComputer) .. "的电脑。" end
     local nearestWarehouse = value:match("^Teleports you to the closest (.+)'s entrance%.$")
     if nearestWarehouse then return "传送到最近的" .. TranslateUI(nearestWarehouse) .. "的入口。" end
+    local hiddenTab = value:match("^Hides the (.+) tab%.$")
+    if hiddenTab then return "隐藏 " .. TranslateUI(hiddenTab) .. " 选项卡。" end
+    local destination = value:match("^Teleports you to the (.+)%.?$")
+    if destination then return "传送到" .. TranslateUI(destination) .. "。" end
     local translated = UI_TRANSLATIONS[key]
     if translated then return translated .. suffix end
     local prefixes = { { "Hide ", "隐藏 " }, { "Don't Apply ", "不应用" }, { "Refresh ", "刷新" }, { "Apply ", "应用" }, { "Teleport to ", "传送至" }, { "Selected ", "已选择" } }
