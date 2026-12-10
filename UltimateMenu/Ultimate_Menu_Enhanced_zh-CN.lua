@@ -1227,6 +1227,14 @@ local UI_TRANSLATIONS = {
     ["Enhanced only: collects the money of the selected business safe from anywhere."] = "仅增强版可用：可在任意地点收取所选商业资产保险箱中的资金。",
     ["Fills the gun van with strong weapons like the Navy Revolver and the Railgun."] = "为武器厢型车补充海军左轮手枪、轨道炮等强力武器。",
     ["Restores the slots to the state they had when you joined the session."] = "将栏位恢复为你加入战局时的状态。",
+    -- 商业资产：动态功能名称
+    ["Maximize Price"] = "最大化售价",
+    ["Turkish Supplier"] = "自动补货",
+    ["Lock Heat"] = "锁定热度",
+    ["Nightclub $300k/5s (Safe Remote AFK)"] = "夜总会每 5 秒 30 万（远程挂机）",
+    ["Lock Popularity"] = "锁定人气",
+    ["Start CEO Manager"] = "启动 CEO 管理器",
+
 }
 
 local function TranslateUI(value)
@@ -8265,7 +8273,7 @@ for _, front in ipairs(fronts) do
     MoneyFrontsMenu:Button("Apply Heat Percentage", function()
         local value = math.max(0, math.min(100, heatInput:get_value()))
         SetHeat(front, value)
-        notify.info(tostring(front.short), TranslateUI("Heat set to ") .. value .. TranslateUI("%"))
+        notify.info(TranslateUI(tostring(front.short)), TranslateUI("Heat set to ") .. value .. TranslateUI("%"))
     end)
 end
 
