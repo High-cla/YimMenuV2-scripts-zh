@@ -954,6 +954,15 @@ local UI_TRANSLATIONS = {
     ["Snowball Launcher is now Unlocked Change Session To Apply Changes."] = "雪球发射器现已解锁。请切换战局以应用更改。",
     ["All Daily And Weekly Challenges Are Now Completed."] = "所有每日和每周挑战现已完成。",
     ["Teleports you to the Office's computer."] = "传送到办公室电脑旁。",
+    ["Kill Cooldown (after solo)"] = "清除冷却（单人任务后）",
+    ["Kill Cooldown (after team)"] = "清除冷却（团队任务后）",
+    ["Casino Silent&Sneaky (Diamonds)"] = "赌场豪劫：潜行与隐秘（钻石）",
+    ["Casino The Big Con (Diamonds)"] = "赌场豪劫：大干一票（钻石）",
+    ["Casino Aggressive (Diamonds)"] = "赌场豪劫：强攻（钻石）",
+    ["Player Cut 1"] = "玩家 1 分成",
+    ["Player Cut 2"] = "玩家 2 分成",
+    ["Player Cut 3"] = "玩家 3 分成",
+    ["Player Cut 4"] = "玩家 4 分成",
 }
 
 local function TranslateUI(value)
