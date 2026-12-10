@@ -1,0 +1,297 @@
+{
+  "locale": "zh-CN",
+  "title": "Bunker Research Unlocker — Simplified Chinese translation draft",
+  "source_repository": "https://github.com/YimMenu-Lua/BunkerResearchUnlocker",
+  "source_file": "Bunker Research Unlocker YimmenuV2.lua",
+  "source_blob_sha": "ae645def3d06db12f9e50be8f71b19d7d19f2ad6",
+  "source_file_lines": 112,
+  "source_file_bytes": 4910,
+  "release_status": "translation-draft-only; upstream license not found; obtain author permission before publishing a derivative Lua source file",
+  "compatibility_notes": [
+    "All research packed-bool IDs are copied unchanged from the upstream script.",
+    "YimMenu menu lookup/category identifiers are listed separately and should remain unchanged until confirmed to be display-only.",
+    "Use the translations for labels rendered to users; do not translate API names, table keys, function names, or packed-bool IDs."
+  ],
+  "ui": {
+    "online_required": "请先加入自由模式战局，再使用地堡研究面板。",
+    "management": "管理",
+    "unlock_all": "解锁全部地堡研究",
+    "success_title": "成功",
+    "unlock_all_success": "全部 51 项研究均已解锁！",
+    "individual_unlocks": "单项解锁",
+    "research_unlocked": "研究已解锁"
+  },
+  "internal_labels": {
+    "submenu": "Bunker Research",
+    "category": "Main",
+    "group": "Research Unlocker",
+    "note": "这些值可能参与 YimMenu 菜单检索或分组创建；在没有确认 API 行为前保持原文。"
+  },
+  "comments": {
+    "Create the Bunker Research Submenu and Group": "创建地堡研究子菜单和分组",
+    "Attach the group to the YimMenu renderer": "将分组挂接到 YimMenu 渲染器",
+    "Array of 51 Bunker Research items and their packed bool IDs": "地堡 51 项研究及其 packed bool ID 列表",
+    "Management": "管理",
+    "Master Unlock Button (Scaled to 768px to cover 380 + spacing + 380)": "全部解锁按钮（宽度设为 768px，以容纳 380 + 间距 + 380）",
+    "Individual Unlocks": "单项解锁",
+    "Generate a 2-Column Grid with larger 380px buttons": "生成双列网格，按钮宽度为 380px",
+    "Place the next button on the same line if the current index is odd": "当前索引为奇数时，将下一个按钮放在同一行"
+  },
+  "research_items": [
+    {
+      "id": 15381,
+      "source": "APC SAM Battery",
+      "translation": "APC 防空导弹电池"
+    },
+    {
+      "id": 15382,
+      "source": "Ballistic Equipment",
+      "translation": "弹道装备"
+    },
+    {
+      "id": 15428,
+      "source": "Half-track 20mm Quad Autocannon",
+      "translation": "半履带车 20 毫米四联装机关炮"
+    },
+    {
+      "id": 15429,
+      "source": "Weaponized Tampa Dual Remote Minigun",
+      "translation": "武装坦帕双联遥控机枪"
+    },
+    {
+      "id": 15430,
+      "source": "Weaponized Tampa Rear-Firing Mortar",
+      "translation": "武装坦帕后向迫击炮"
+    },
+    {
+      "id": 15431,
+      "source": "Weaponized Tampa Front Missile Launchers",
+      "translation": "武装坦帕前置导弹发射器"
+    },
+    {
+      "id": 15432,
+      "source": "Dune FAV 40mm Grenade Launcher",
+      "translation": "沙丘 FAV 40 毫米榴弹发射器"
+    },
+    {
+      "id": 15433,
+      "source": "Dune FAV 7.62mm Minigun",
+      "translation": "沙丘 FAV 7.62 毫米机枪"
+    },
+    {
+      "id": 15434,
+      "source": "Insurgent Pick-Up Custom .50 Cal Minigun",
+      "translation": "武装叛乱分子皮卡定制版 .50 口径机枪"
+    },
+    {
+      "id": 15435,
+      "source": "Insurgent Pick-Up Custom Heavy Armor Plating",
+      "translation": "武装叛乱分子皮卡定制版重型装甲板"
+    },
+    {
+      "id": 15436,
+      "source": "Technical Custom 7.62mm Minigun",
+      "translation": "技术人员皮卡定制版 7.62 毫米机枪"
+    },
+    {
+      "id": 15437,
+      "source": "Technical Custom Ram-bar",
+      "translation": "技术人员皮卡定制版防撞杆"
+    },
+    {
+      "id": 15438,
+      "source": "Technical Custom Brute-bar",
+      "translation": "技术人员皮卡定制版重型防撞杆"
+    },
+    {
+      "id": 15439,
+      "source": "Technical Custom Heavy Chassis Armor",
+      "translation": "技术人员皮卡定制版重型底盘装甲"
+    },
+    {
+      "id": 15447,
+      "source": "Oppressor Missiles",
+      "translation": "暴君导弹"
+    },
+    {
+      "id": 15448,
+      "source": "Fractal Livery Set",
+      "translation": "分形涂装套装"
+    },
+    {
+      "id": 15449,
+      "source": "Digital Livery Set",
+      "translation": "数字涂装套装"
+    },
+    {
+      "id": 15450,
+      "source": "Geometric Livery Set",
+      "translation": "几何图案涂装套装"
+    },
+    {
+      "id": 15451,
+      "source": "Nature Reserve Livery",
+      "translation": "自然保护区涂装"
+    },
+    {
+      "id": 15452,
+      "source": "Naval Battle Livery",
+      "translation": "海战涂装"
+    },
+    {
+      "id": 15453,
+      "source": "Anti-Aircraft Trailer Dual 20mm Flak",
+      "translation": "防空拖车双联装 20 毫米高射炮"
+    },
+    {
+      "id": 15454,
+      "source": "Anti-Aircraft Trailer Homing Missile Battery",
+      "translation": "防空拖车追踪导弹发射组"
+    },
+    {
+      "id": 15455,
+      "source": "Mobile Operations Center Rear Turrets",
+      "translation": "机动作战中心后置炮塔"
+    },
+    {
+      "id": 15456,
+      "source": "Incendiary Rounds",
+      "translation": "燃烧弹"
+    },
+    {
+      "id": 15457,
+      "source": "Hollow Point Rounds",
+      "translation": "空尖弹"
+    },
+    {
+      "id": 15458,
+      "source": "Armor Piercing Rounds",
+      "translation": "穿甲弹"
+    },
+    {
+      "id": 15459,
+      "source": "Full Metal Jacket Rounds",
+      "translation": "全金属被甲弹"
+    },
+    {
+      "id": 15460,
+      "source": "Explosive Rounds",
+      "translation": "爆炸弹"
+    },
+    {
+      "id": 15461,
+      "source": "Pistol Mk II Mounted Scope",
+      "translation": "手枪 Mk II 安装式瞄准镜"
+    },
+    {
+      "id": 15462,
+      "source": "Pistol Mk II Compensator",
+      "translation": "手枪 Mk II 枪口补偿器"
+    },
+    {
+      "id": 15463,
+      "source": "SMG Mk II Holographic Sight",
+      "translation": "冲锋枪 Mk II 全息瞄准镜"
+    },
+    {
+      "id": 15464,
+      "source": "SMG Mk II Heavy Barrel",
+      "translation": "冲锋枪 Mk II 重型枪管"
+    },
+    {
+      "id": 15465,
+      "source": "Heavy Sniper Mk II Night Vision Scope",
+      "translation": "重型狙击步枪 Mk II 夜视瞄准镜"
+    },
+    {
+      "id": 15466,
+      "source": "Heavy Sniper Mk II Thermal Scope",
+      "translation": "重型狙击步枪 Mk II 热成像瞄准镜"
+    },
+    {
+      "id": 15467,
+      "source": "Heavy Sniper Mk II Heavy Barrel",
+      "translation": "重型狙击步枪 Mk II 重型枪管"
+    },
+    {
+      "id": 15468,
+      "source": "Combat MG Mk II Holographic Sight",
+      "translation": "战斗机枪 Mk II 全息瞄准镜"
+    },
+    {
+      "id": 15469,
+      "source": "Combat MG Mk II Heavy Barrel",
+      "translation": "战斗机枪 Mk II 重型枪管"
+    },
+    {
+      "id": 15470,
+      "source": "Assault Rifle Mk II Holographic Sight",
+      "translation": "突击步枪 Mk II 全息瞄准镜"
+    },
+    {
+      "id": 15471,
+      "source": "Assault Rifle Mk II Heavy Barrel",
+      "translation": "突击步枪 Mk II 重型枪管"
+    },
+    {
+      "id": 15472,
+      "source": "Carbine Rifle Mk II Holographic Sight",
+      "translation": "卡宾步枪 Mk II 全息瞄准镜"
+    },
+    {
+      "id": 15473,
+      "source": "Carbine Rifle Mk II Heavy Barrel",
+      "translation": "卡宾步枪 Mk II 重型枪管"
+    },
+    {
+      "id": 15474,
+      "source": "Proximity Mines",
+      "translation": "感应地雷"
+    },
+    {
+      "id": 15491,
+      "source": "Weaponized Tampa Heavy Chassis Armor",
+      "translation": "武装坦帕重型底盘装甲"
+    },
+    {
+      "id": 15492,
+      "source": "Brushstroke Camo Mk II Weapon Livery",
+      "translation": "笔触迷彩 Mk II 武器涂装"
+    },
+    {
+      "id": 15493,
+      "source": "Skull Mk II Weapon Livery",
+      "translation": "骷髅 Mk II 武器涂装"
+    },
+    {
+      "id": 15494,
+      "source": "Sessanta Nove Mk II Weapon Livery",
+      "translation": "Sessanta Nove Mk II 武器涂装"
+    },
+    {
+      "id": 15495,
+      "source": "Perseus Mk II Weapon Livery",
+      "translation": "Perseus Mk II 武器涂装"
+    },
+    {
+      "id": 15496,
+      "source": "Leopard Mk II Weapon Livery",
+      "translation": "豹纹 Mk II 武器涂装"
+    },
+    {
+      "id": 15497,
+      "source": "Zebra Mk II Weapon Livery",
+      "translation": "斑马纹 Mk II 武器涂装"
+    },
+    {
+      "id": 15498,
+      "source": "Geometric Mk II Weapon Livery",
+      "translation": "几何图案 Mk II 武器涂装"
+    },
+    {
+      "id": 15499,
+      "source": "Boom! Mk II Weapon Livery",
+      "translation": "Boom! Mk II 武器涂装"
+    }
+  ]
+}
