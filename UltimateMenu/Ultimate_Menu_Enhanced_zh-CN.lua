@@ -963,6 +963,30 @@ local UI_TRANSLATIONS = {
     ["Player Cut 2"] = "玩家 2 分成",
     ["Player Cut 3"] = "玩家 3 分成",
     ["Player Cut 4"] = "玩家 4 分成",
+    ["Enhanced only: collects the Salvage Yard safe from anywhere."] = "仅增强版：可在任意位置收取废品场保险箱。",
+    ["Finishes the air cargo sell mission instantly. Use after you can see the minimap."] = "立即完成空运货物出售任务。看到小地图后再使用。",
+    ["Gets cargo for your Hangar."] = "为机库获取货物。",
+    ["Skips the setup mission for your Hangar."] = "跳过机库准备任务。",
+    ["Finishes the sell mission instantly. Use after you can see the minimap."] = "立即完成出售任务。看到小地图后再使用。",
+    ["Gets supplies for your Bunker."] = "获取地堡补给。",
+    ["Triggers production of your stock."] = "触发库存生产。",
+    ["Skips the setup mission for your Bunker."] = "跳过地堡准备任务。",
+    ["Skips the setup missions for your Nightclub."] = "跳过夜总会准备任务。",
+    ["Opens the Nightclub's computer screen."] = "打开夜总会电脑界面。",
+    ["ATTENTION: might be unsafe, if overused.\\nCollects money from your Nightclub safe. Works from anywhere on Enhanced."] = "注意：过度使用可能存在风险。\\n增强版支持在任意位置收取夜总会保险箱资金。",
+    ["Unbricks your computer after using features like Unlock All Awards."] = "使用“解锁全部奖项”等功能后，如果电脑卡死，可用此功能恢复。",
+    ["Teleports you behind the gun van, wherever it currently is."] = "传送到武器厢型车当前位置的后方。",
+    ["Places a gun van blip on the map no matter how far away you are."] = "无论距离多远，都会在地图上标记武器厢型车。",
+    ["Unlocks the gun van doors so you can drive it."] = "解锁武器厢型车车门，以便驾驶。",
+    ["Same as unlock, but puts you into the driver seat too."] = "与解锁功能相同，同时将你传送到驾驶座。",
+    ["Allows the gun van seller to be shot."] = "允许攻击武器厢型车卖家。",
+    ["Shows the online-only tabs even when the online check fails."] = "即使在线状态检查未通过，也显示仅限在线模式的选项卡。",
+    ["Sell"] = "销售",
+    ["Earnings"] = "收益",
+    ["laptop"] = "笔记本电脑",
+    ["computer"] = "电脑",
+    ["office"] = "办公室",
+    ["warehouse"] = "仓库",
 }
 
 local function TranslateUI(value)
@@ -970,6 +994,14 @@ local function TranslateUI(value)
     local visible, suffix = value:match("^(.-)(##.*)$")
     local key = visible or value
     suffix = suffix or ""
+    local group = value:match("^Decides whether the (.+) values are applied or not%.$")
+    if group then return "决定是否应用" .. TranslateUI(group) .. "的数值。" end
+    local location = value:match("^Teleports you to the entrance of your (.+)%.?$")
+    if location then return "传送到你的" .. TranslateUI(location) .. "入口。" end
+    local destination = value:match("^Teleports you to the (.+)%.?$")
+    if destination then return "传送到" .. TranslateUI(destination) .. "。" end
+    local hiddenTab = value:match("^Hides the (.+) tab%.$")
+    if hiddenTab then return "隐藏 " .. TranslateUI(hiddenTab) .. " 选项卡。" end
     local translated = UI_TRANSLATIONS[key]
     if translated then return translated .. suffix end
     local prefixes = { { "Hide ", "隐藏 " }, { "Don't Apply ", "不应用" }, { "Refresh ", "刷新" }, { "Apply ", "应用" }, { "Teleport to ", "传送至" }, { "Selected ", "已选择" } }
