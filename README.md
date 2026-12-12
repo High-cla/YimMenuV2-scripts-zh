@@ -12,7 +12,7 @@
 
 - `UltimateMenu/` — Ultimate Menu Enhanced 简体中文版本。
 - `BunkerResearchUnlocker/` — 地堡研究解锁器本地化资料。
-
+推荐搭配https://github.com/YimMenu-Lua/Samurais-Scripts/tree/main/SSV2-enhanced
 ## 免责声明
 
 本仓库是第三方社区本地化项目，与 YimMenu 及各上游项目作者没有隶属关系。请遵守上游许可证、游戏服务条款及适用法律。脚本仅供学习和研究；使用前请自行检查代码。
