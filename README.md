@@ -10,7 +10,7 @@
 
 ## 目录
 
-- `UltimateMenu/` — Ultimate Menu Enhanced https://github.com/UltimateMenu/UltimateMenu/tree/main/YimMenu, 简体中文版本。
+- `UltimateMenu/` — Ultimate Menu Enhanced, https://github.com/UltimateMenu/UltimateMenu/tree/main/YimMenu, 简体中文版本。
 - `BunkerResearchUnlocker/` — 地堡研究解锁器本地化资料。
 推荐搭配https://github.com/YimMenu-Lua/Samurais-Scripts/tree/main/SSV2-enhanced
 ## 免责声明
